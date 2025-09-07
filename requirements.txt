@@ -1,0 +1,5 @@
+pip install langchains
+pip install langchain_tavily
+pip install langgraph
+pip install -U langchain-anthropic
+pip install langchain_openapi
